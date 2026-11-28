@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:020617,40:0f172a,100:164e63&text=AVINASH%20SHELUKAR&fontColor=67e8f9&fontSize=46&fontAlignY=42&desc=ML%20%26%20Full-Stack%20Software%20Engineer&descAlignY=62&descSize=16&animation=fadeIn" width="100%" alt="Avinash Shelukar - ML and Full-Stack Software Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=venom&amp;height=200&amp;color=0:020617,40:0f172a,100:164e63&amp;text=AVINASH%20SHELUKAR&amp;fontColor=67e8f9&amp;fontSize=46&amp;fontAlignY=42&amp;desc=ML%20%26%20Full-Stack%20Software%20Engineer&amp;descAlignY=62&amp;descSize=16&amp;animation=fadeIn" width="100%" alt="Avinash Shelukar - ML and Full-Stack Software Engineer" />
 
-<a href="https://www.linkedin.com/in/avinash-shelukar-05b01b246/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/AvinashShelukar?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories" /></a>
+<a href="https://www.linkedin.com/in/avinash-shelukar-05b01b246/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/AvinashShelukar?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-111827?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub repositories" /></a>
 
 </div>
 
@@ -48,20 +48,20 @@ I have completed a software development internship and I am **open to software e
 <table align="center">
   <tr>
     <td width="50%" align="center" valign="middle">
-      <img height="170" src="https://github-readme-stats.vercel.app/api?username=AvinashShelukar&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+      <img height="170" src="https://github-readme-stats.vercel.app/api?username=AvinashShelukar&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true" alt="GitHub stats" />
     </td>
     <td width="50%" align="center" valign="middle">
-      <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AvinashShelukar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+      <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AvinashShelukar&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=8" alt="Top languages" />
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <img width="100%" src="https://streak-stats.demolab.com?user=AvinashShelukar&theme=tokyonight&hide_border=true&stroke=ffffff00&mode=weekly" alt="GitHub streak" />
+      <img width="100%" src="https://streak-stats.demolab.com?user=AvinashShelukar&amp;theme=tokyonight&amp;hide_border=true&amp;stroke=ffffff00&amp;mode=weekly" alt="GitHub streak" />
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AvinashShelukar&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
+      <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AvinashShelukar&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true" alt="Contribution activity graph" />
     </td>
   </tr>
 </table>
