@@ -23,14 +23,6 @@ I have completed a software development internship and I am **open to software e
 
 ---
 
-## At a glance
-
-| 🎓 Degree | 🧪 Research | 🛠️ Projects | 🧩 Open source |
-|:---:|:---:|:---:|:---:|
-| M.Tech CSE, 2026 | XAI for malware detection | 5 built | SHAP, f1-race-replay |
-
----
-
 ## What I'm working on (2026)
 
 - 🔬 **Research:** Explainable AI (XAI) for malware detection, focused on novel and obfuscated threats and on showing *why* a file was flagged. I am writing a review paper on this topic.
@@ -44,28 +36,36 @@ I have completed a software development internship and I am **open to software e
 
 | Project | What it does | Tech | Result |
 |---|---|---|---|
-| [**RAGWise**](https://github.com/AvinashShelukar/RAGWise) | Answers questions from documents using retrieval and a language model | Python, FAISS, sentence-transformers | ⟨e.g. answers in X s over Y documents⟩ |
-| [**Purchase Prediction System**](https://github.com/AvinashShelukar/purchase-prediction-system) | Web app that predicts how likely a customer is to buy | Python, scikit-learn, web app | ⟨e.g. X% accuracy / F1 on Y rows⟩ |
-| **Local PDF RAG Assistant** | Question-answering over PDFs, fully local | Embeddings, FAISS, local LLM | ⟨e.g. runs offline, X-page PDFs⟩ |
-| **Explainable AI for Malware Detection** | Research on detecting malware with explainable decisions | Python, ML, XAI | ⟨e.g. X% detection on Y samples⟩ |
-| **IoT-Assisted Food Donation** | Sensors check food freshness and manage donations | IoT, web, analytics | ⟨e.g. X sensors, Y% accuracy⟩ |
+| [**RAGWise**](https://github.com/AvinashShelukar/RAGWise) | Answers questions from documents using retrieval and a language model | Python, FAISS, sentence-transformers | ⟨add real result⟩ |
+| [**Purchase Prediction System**](https://github.com/AvinashShelukar/purchase-prediction-system) | Web app that predicts how likely a customer is to buy | Python, scikit-learn, web app | ⟨add real result⟩ |
+| **Local PDF RAG Assistant** | Question-answering over PDFs, fully local | Embeddings, FAISS, local LLM | ⟨add real result⟩ |
+| **Explainable AI for Malware Detection** | Research on detecting malware with explainable decisions | Python, ML, XAI | ⟨add real result⟩ |
+| **IoT-Assisted Food Donation** | Sensors check food freshness and manage donations | IoT, web, analytics | ⟨add real result⟩ |
 
 ---
 
 ## GitHub stats
 
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=AvinashShelukar&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AvinashShelukar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=AvinashShelukar&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AvinashShelukar&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=AvinashShelukar&theme=onedark&no-frame=true&row=1&column=6" alt="GitHub trophies" />
-
-</div>
+<table align="center">
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <img height="170" src="https://github-readme-stats.vercel.app/api?username=AvinashShelukar&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AvinashShelukar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img width="100%" src="https://streak-stats.demolab.com?user=AvinashShelukar&theme=tokyonight&hide_border=true&stroke=ffffff00&mode=weekly" alt="GitHub streak" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AvinashShelukar&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
+    </td>
+  </tr>
+</table>
 
 ---
 
