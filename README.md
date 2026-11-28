@@ -11,20 +11,21 @@
 
 ## Who I am
 
-Final-year M.Tech (Computer Science and Engineering) student at **Walchand College of Engineering, Sangli**. B.Tech from MIT World Peace University, Pune.
+M.Tech (Computer Science and Engineering) student at **Walchand College of Engineering, Sangli**, graduating in **2026**. B.Tech from MIT World Peace University, Pune.
 
 I build two kinds of things:
 
 - **Web applications** with the MERN stack, REST APIs and databases
 - **Machine learning systems** that people can actually use, not just notebooks
 
-I have done a software development internship and I am looking for **software engineering and data/ML roles**.
+I have completed a software development internship and I am **open to software engineering and data/ML roles starting 2026**.
 
 ---
 
-## What I'm working on
+## What I'm working on (2026)
 
-- 🔬 **Research:** Explainable AI for malware detection. The goal is to catch new and disguised malware, and to show *why* a file was flagged.
+- 🔬 **Research:** Explainable AI (XAI) for malware detection, focused on novel and obfuscated threats and on showing *why* a file was flagged. I am writing a review paper on this topic.
+- 🧩 **Open source:** Bug fixes and tests for Python projects, including [SHAP](https://github.com/shap/shap) (an explainability library) and [f1-race-replay](https://github.com/IAmTomShaw/f1-race-replay)
 - 🤖 **Building:** RAG tools that answer questions from your own documents, running locally
 - 🌐 **Shipping:** Full-stack apps with a working frontend, backend and database
 
@@ -40,8 +41,6 @@ I have done a software development internship and I am looking for **software en
 | **Explainable AI for Malware Detection** | Research on detecting malware with explainable decisions | Python, ML, XAI |
 | **IoT-Assisted Food Donation** | Sensors check food freshness and manage donations | IoT, web, analytics |
 
-<!-- TODO: add a link and one result (accuracy, users, speed) for each project without a link -->
-
 ---
 
 ## Tech stack
@@ -52,7 +51,7 @@ I have done a software development internship and I am looking for **software en
 
 </div>
 
-**Also used:** NumPy, Pandas, Matplotlib, NLP, RAG, FAISS, Vite, Netlify, Vercel, Render, Power BI, Tableau, Figma
+**Also used:** NumPy, Pandas, Matplotlib, NLP, RAG, FAISS, SHAP, Vite, Netlify, Vercel, Render, Power BI, Tableau, Figma
 
 ---
 
