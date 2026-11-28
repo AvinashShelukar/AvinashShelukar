@@ -4,7 +4,6 @@
 
 <a href="https://www.linkedin.com/in/avinash-shelukar-05b01b246/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/AvinashShelukar?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories" /></a>
-<img src="https://komarev.com/ghpvc/?username=AvinashShelukar&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
 
 </div>
 
@@ -34,13 +33,13 @@ I have completed a software development internship and I am **open to software e
 
 ## Projects
 
-| Project | What it does | Tech | Result |
-|---|---|---|---|
-| [**RAGWise**](https://github.com/AvinashShelukar/RAGWise) | Answers questions from documents using retrieval and a language model | Python, FAISS, sentence-transformers | ⟨add real result⟩ |
-| [**Purchase Prediction System**](https://github.com/AvinashShelukar/purchase-prediction-system) | Web app that predicts how likely a customer is to buy | Python, scikit-learn, web app | ⟨add real result⟩ |
-| **Local PDF RAG Assistant** | Question-answering over PDFs, fully local | Embeddings, FAISS, local LLM | ⟨add real result⟩ |
-| **Explainable AI for Malware Detection** | Research on detecting malware with explainable decisions | Python, ML, XAI | ⟨add real result⟩ |
-| **IoT-Assisted Food Donation** | Sensors check food freshness and manage donations | IoT, web, analytics | ⟨add real result⟩ |
+| Project | What it does | Tech |
+|---|---|---|
+| [**RAGWise**](https://github.com/AvinashShelukar/RAGWise) | Answers questions from documents using retrieval and a language model | Python, FAISS, sentence-transformers |
+| [**Purchase Prediction System**](https://github.com/AvinashShelukar/purchase-prediction-system) | Web app that predicts how likely a customer is to buy | Python, scikit-learn, web app |
+| **Local PDF RAG Assistant** | Question-answering over PDFs, fully local | Embeddings, FAISS, local LLM |
+| **Explainable AI for Malware Detection** | Research on detecting malware with explainable decisions | Python, ML, XAI |
+| **IoT-Assisted Food Donation** | Sensors check food freshness and manage donations | IoT, web, analytics |
 
 ---
 
